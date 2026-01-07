@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<danh_sach_sinh_vien>
+    <sinh_vien>
+        <ma_sv>SV001</ma_sv>
+        <ten_sv>Tran Thi Bich</ten_sv>
+        <nam_sinh>2004</nam_sinh>
+        <lop>Kinh Te 01</lop>
+        <gioi_tinh>Nu</gioi_tinh>
+    </sinh_vien>
+    <sinh_vien>
+        <ma_sv>SV002</ma_sv>
+        <ten_sv>Le Van Nam</ten_sv>
+        <nam_sinh>2003</nam_sinh>
+        <lop>CNTT 02</lop>
+        <gioi_tinh>Nam</gioi_tinh>
+    </sinh_vien>
+</danh_sach_sinh_vien>
